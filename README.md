@@ -8,11 +8,16 @@ A Windows app that turns long videos into short vertical clips with captions. It
 - Saves 1080×1920 MP4s, or cut points and caption files for Premiere Pro
 - Optional smarter picks from Qwen on your PC (through [Ollama](https://ollama.com)), or from the Claude API
 
+## Install
+
+Download [Clip Desk Setup.exe](https://github.com/Nyldesu/Clip-Desk/raw/main/installer/Clip%20Desk%20Setup.exe) and run it. It isn't signed, so Windows may show a blue warning: choose **More info**, then **Run anyway**.
+
 ## Folders
 
 - `app/`: the app itself. `app.py` is the local server, `engine.py` does the video work and `web/index.html` is the screen.
 - `launcher/`: the C++ program that becomes `Clip Desk.exe`. It opens the window and starts the app.
 - `build/`: scripts that make the Windows installer.
+- `installer/`: the finished installer, stored with Git LFS.
 
 ## Run from source
 
