@@ -1,0 +1,6 @@
+__pycache__/
+/app/data/
+/build/get/
+/build/out/
+venv/
+.venv/
